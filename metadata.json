@@ -1,0 +1,6 @@
+{
+  "name": "NexStaff Tech - Software Staffing & Recruitment Services",
+  "description": "Modern software staffing and tech recruitment agency platform featuring interactive job listings, client testimonials, hiring cost estimators, candidate & employer portals, and tech vetting pipelines.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
